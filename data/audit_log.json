@@ -1,0 +1,118 @@
+[
+  {
+    "run_id": "groww_2026-W24",
+    "timestamp": "2026-06-13T11:43:49.369246",
+    "doc_response": {
+      "status": "success",
+      "result": {
+        "replies": [
+          {}
+        ],
+        "writeControl": {
+          "requiredRevisionId": "AFwiY1-eK6YRSkgxARma_vxiUGqSbCDbarZQE0a7Zkui16KIy2IfDSrrKHNaUh1haW-GeDHNgKYPfADioPGopU7vlv6WW6lkJTuFcGT6ycI"
+        },
+        "documentId": "193Q3W7jvQAunDk15sg-yOhicO7jvjSi6hMZoE6y4CgY"
+      }
+    },
+    "email_response": {
+      "status": "success",
+      "result": {
+        "id": "r-8869967169950899992",
+        "message": {
+          "id": "19ebf9d8197c5c1a",
+          "threadId": "19ebf9d8197c5c1a",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_commented_run_id": "groww_2026-W25",
+    "timestamp": "2026-06-20T22:17:25.012969",
+    "doc_response": {
+      "status": "success",
+      "result": {
+        "replies": [
+          {}
+        ],
+        "writeControl": {
+          "requiredRevisionId": "ALtnJHzQvOZG2BNZ1YCiFHm0r7CieCzPVLU0RPUbyXCVJvTjiKaZN4zV8WxsHAfYRdRoakqHwzf7T3NgSQuR83bdS9ZTxcGAA_bZMJZZUfo"
+        },
+        "documentId": "193Q3W7jvQAunDk15sg-yOhicO7jvjSi6hMZoE6y4CgY"
+      }
+    },
+    "email_response": {
+      "status": "success",
+      "result": {
+        "id": "r-5978702739846108204",
+        "message": {
+          "id": "19eeb146c269281f",
+          "threadId": "19eeb146c269281f",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_commented_run_id2": "groww_2026-W25",
+    "timestamp": "2026-06-21T22:31:17.017876",
+    "doc_response": {
+      "status": "success",
+      "result": {
+        "replies": [
+          {}
+        ],
+        "writeControl": {
+          "requiredRevisionId": "ALtnJHwEGfiICFrHjpUq3SkyauLSJnZhBNwo-FvbIQgDPVv7vPaMnOG4aj-S-ZwKIxMgC0cgDI4BdqW9mVjQqxXVSW6zN_Oy0djTh28wtj4"
+        },
+        "documentId": "193Q3W7jvQAunDk15sg-yOhicO7jvjSi6hMZoE6y4CgY"
+      }
+    },
+    "email_response": {
+      "status": "success",
+      "result": {
+        "id": "r-6871136597843684985",
+        "message": {
+          "id": "19eeb211e1975f09",
+          "threadId": "19eeb211e1975f09",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "groww_2026-W25",
+    "timestamp": "2026-06-21T22:38:08.235600",
+    "doc_response": {
+      "status": "success",
+      "result": {
+        "replies": [
+          {}
+        ],
+        "writeControl": {
+          "requiredRevisionId": "ALtnJHwwd2eLmz-gqCc2tloWCgdQiJ2n7TkSgMSvnSdqyv5ckF6a-_uW7c-Tv0LR3ImNXFEYr7UeHZvlmDxOhUoKvC9pHjlPQzMEN0JSIps"
+        },
+        "documentId": "193Q3W7jvQAunDk15sg-yOhicO7jvjSi6hMZoE6y4CgY"
+      }
+    },
+    "email_response": {
+      "status": "success",
+      "result": {
+        "id": "r8919451692576289425",
+        "message": {
+          "id": "19eeb2765bbac513",
+          "threadId": "19eeb2765bbac513",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      }
+    }
+  }
+]
